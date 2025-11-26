@@ -1,0 +1,29 @@
+Sample,Timestamp,Result,OCP_Current_A,Notes
+1,2025-11-26 20:26:02,ERROR,0.0000,invalid literal for int() with base 10: 'Error'
+2,2025-11-26 20:26:04,ERROR,0.0000,invalid literal for int() with base 10: 'Error'
+3,2025-11-26 20:26:07,ERROR,0.0000,invalid literal for int() with base 10: 'Error'
+4,2025-11-26 20:26:09,ERROR,0.0000,invalid literal for int() with base 10: 'Error'
+5,2025-11-26 20:26:12,ERROR,0.0000,invalid literal for int() with base 10: 'Error'
+6,2025-11-26 20:26:14,ERROR,0.0000,invalid literal for int() with base 10: 'Error'
+7,2025-11-26 20:26:17,ERROR,0.0000,invalid literal for int() with base 10: 'Error'
+8,2025-11-26 20:26:19,ERROR,0.0000,invalid literal for int() with base 10: 'Error'
+9,2025-11-26 20:26:22,ERROR,0.0000,invalid literal for int() with base 10: 'Error'
+10,2025-11-26 20:26:24,ERROR,0.0000,invalid literal for int() with base 10: 'Error'
+11,2025-11-26 20:36:47,ERROR,0.0000,invalid literal for int() with base 10: 'Error'
+12,2025-11-26 20:36:50,ERROR,0.0000,invalid literal for int() with base 10: 'Error'
+13,2025-11-26 20:36:52,ERROR,0.0000,invalid literal for int() with base 10: 'Error'
+14,2025-11-26 20:36:55,ERROR,0.0000,invalid literal for int() with base 10: 'Error'
+15,2025-11-26 20:36:57,ERROR,0.0000,invalid literal for int() with base 10: 'Error'
+16,2025-11-26 20:37:00,ERROR,0.0000,invalid literal for int() with base 10: 'Error'
+17,2025-11-26 20:37:02,ERROR,0.0000,invalid literal for int() with base 10: 'Error'
+18,2025-11-26 20:37:05,ERROR,0.0000,invalid literal for int() with base 10: 'Error'
+19,2025-11-26 20:37:07,ERROR,0.0000,invalid literal for int() with base 10: 'Error'
+20,2025-11-26 20:37:10,ERROR,0.0000,invalid literal for int() with base 10: 'Error'
+21,2025-11-26 20:37:12,ERROR,0.0000,invalid literal for int() with base 10: 'Error'
+22,2025-11-26 20:37:15,ERROR,0.0000,invalid literal for int() with base 10: 'Error'
+23,2025-11-26 20:37:17,ERROR,0.0000,invalid literal for int() with base 10: 'Error'
+24,2025-11-26 20:39:55,ERROR,0.0000,Load returned error when checking TESTING? status
+25,2025-11-26 20:39:57,ERROR,0.0000,Load returned error when checking TESTING? status
+26,2025-11-26 20:40:00,ERROR,0.0000,Load returned error when checking TESTING? status
+27,2025-11-26 20:40:02,ERROR,0.0000,Load returned error when checking TESTING? status
+28,2025-11-26 20:40:05,ERROR,0.0000,Load returned error when checking TESTING? status
